@@ -823,5 +823,14 @@
     "culprit_reason": "REASON: A LIT ROOM TURNS GLASS INTO A MIRROR; YOU CANNOT SEE OUTSIDE INTO PITCH BLACK!",
     "logic_score": 9,
     "generated_at": "46876787520"
+  },
+  {
+    "topic_name": "Historic Grand Hotel Penthouse Blackout",
+    "title": "The Penthouse Blackout Murder ⚡ #Shorts",
+    "setting_theme": "Historic Grand Hotel Penthouse",
+    "culprit_role": "THE CHEF",
+    "culprit_reason": "REASON: DIGITAL MICROWAVE DISPLAYS ARE COMPLETELY DARK DURING A POWER OUTAGE!",
+    "logic_score": 9,
+    "generated_at": "48055239439"
   }
 ]
