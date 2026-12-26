@@ -895,5 +895,14 @@
     "culprit_reason": "REASON: A LIT ROOM TURNS GLASS INTO A MIRROR; YOU CANNOT SEE OUTSIDE INTO PITCH BLACK!",
     "logic_score": 9,
     "generated_at": "51781676640"
+  },
+  {
+    "topic_name": "Stradivarius Atelier Murder",
+    "title": "The Violin Atelier Murder 🔍 #Shorts",
+    "setting_theme": "Stradivarius Violin Atelier",
+    "culprit_role": "THE WOOD VARNISHER",
+    "culprit_reason": "LOOKING THROUGH GLASS FROM A BRIGHTLY LIT ROOM INTO PITCH DARKNESS SHOWS ONLY INTERIOR REFLECTIONS, NOT THE DARK OUTSIDE!",
+    "logic_score": 9,
+    "generated_at": "51944617753"
   }
 ]
